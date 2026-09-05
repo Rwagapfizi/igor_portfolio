@@ -54,7 +54,7 @@ body::before {
   max-width: var(--max);
   margin: auto;
   /* padding: 0 28px; */
-  padding: 0 28px;
+  padding: 0 28px 0px 15px;
   position: relative;
   z-index: 20
 }
